@@ -11,6 +11,7 @@ Foram **24 milhões de vítimas** de golpes financeiros em 12 meses no Brasil (F
 1. **Simulador de golpes** — histórias fictícias e ramificadas (falsa central de segurança, parente de número novo, boleto trocado, falso aluguel, parente em apuros) para treinar o reconhecimento dos sinais errando sem perder nada. Roda no navegador, no site.
 2. **Verificador de mensagens 100% local** — cole a mensagem suspeita: ele pontua os sinais de golpe documentados e explica cada um em linguagem simples. **Nada sai do seu aparelho.** Aponta sinais; nunca dá veredicto.
 3. **Cartão de ação do MED** — os primeiros passos depois de um Pix de golpe: contestar já no aplicativo do banco, prazo de até 80 dias, o que guardar de prova, onde reclamar se o banco negar.
+4. **Cartão do MED para a geladeira (PDF)** — o mesmo cartão em uma página A4 para imprimir e colar na geladeira, com campos para preencher à mão (banco, telefone do cartão, protocolo): `assets/med-card-pt.pdf`.
 
 Desenho pensado para quem mais sofre tentativa de golpe: **letra grande, frases curtas, botões grandes** — acessibilidade como requisito, não enfeite.
 

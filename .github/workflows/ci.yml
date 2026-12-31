@@ -20,9 +20,16 @@ jobs:
         run: |
           PYTHONPATH=src python -m pausa_pix check "central de segurança, urgente, faça um pix de segurança para a conta segura" | grep -q '"band": "high"'
           PYTHONPATH=src python -m pausa_pix check "Domingo tem almoço aqui em casa, tragam uma sobremesa." | grep -q '"band": "low"'
+      - name: Rebuild the fridge-door MED cards and check determinism
+        run: |
+          python3 tools/build_med_card.py
+          git diff --exit-code -- assets/med-card-pt.pdf assets/med-card-en.pdf assets/med-card-es.pdf
       - name: Rebuild the site and check the tools are embedded
         run: |
           python3 tools/build_site.py
           grep -q "sim-root" pt/index.html en/index.html es/index.html
           grep -q "checker-text" pt/index.html en/index.html es/index.html
+          grep -q "med-card-pt.pdf" pt/index.html
+          grep -q "med-card-en.pdf" en/index.html
+          grep -q "med-card-es.pdf" es/index.html
           git diff --exit-code -- pt en es index.html

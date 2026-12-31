@@ -20,10 +20,10 @@ platform changes or scam rates, which no code here can move.
 | E1 | Trilingual site generated from sources, elderly-first (large type, big buttons, plain language) | done |
 | E2 | CI: tests + CLI smoke + site rebuild determinism check | done |
 | F1 | Audio narration of the scenarios and the MED card (post-v1.0 candidate) | open |
-| F2 | Printable fridge-door MED card (PDF) (post-v1.0 candidate) | open |
+| F2 | Printable fridge-door MED card (PDF) — one A4 page per language, large type, hand fill-in fields (bank, card phone, protocol); pure-stdlib generator `tools/build_med_card.py`, facts re-verified against BCB sources on 2026-12-31 | done |
 
 ## Current count
 
-**10/12 sub-milestones = 83% of v1.0.** The two open items (F1, F2) are
-distribution formats of content that already exists, not new claims.
+**11/12 sub-milestones = 92% of v1.0.** The one open item (F1) is a
+distribution format of content that already exists, not a new claim.
 Version stays 0.1.x until 12/12.

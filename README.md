@@ -11,6 +11,7 @@ Brazil counted **24 million victims** of financial scams in 12 months (FBSP/Data
 1. **Scam simulator** — fictional branching stories (fake bank security desk, relative on a new number, swapped bill, fake rental, relative in trouble) to train red-flag recognition by erring at no cost. Runs in the browser, on the site.
 2. **100%-local message checker** — paste a suspicious message: it scores documented scam signs and explains each in plain language. **Nothing leaves your device.** It points out signs; it never issues a verdict.
 3. **MED action card** — the first steps after a scam Pix: dispute at once in your bank's app, the up-to-80-day window, what evidence to save, where to complain if the bank denies.
+4. **Fridge-door MED card (PDF)** — the same card as a one-page A4 sheet to print and stick on the fridge, with hand fill-in fields (bank, card phone number, protocol): `assets/med-card-en.pdf`.
 
 Designed for the audience that suffers the most attempts: **large type, short sentences, big buttons** — accessibility as a requirement, not decoration.
 

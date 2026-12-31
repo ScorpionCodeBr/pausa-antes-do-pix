@@ -140,6 +140,8 @@ LANGS = {
         checker_score="Sinais encontrados: {score} de 100 — faixa: {band}",
         bands={"high": "MUITOS SINAIS DE GOLPE", "medium": "ATENÇÃO", "low": "POUCOS SINAIS"},
         paper_label="O desenho completo — evidências, pesos, limites",
+        med_pdf_file="med-card-pt.pdf",
+        med_pdf_label="Baixar o cartão do MED para a geladeira (PDF para imprimir)",
         footer="Pausa Antes do Pix · Código aberto sob AGPLv3 · Banco não pede Pix para proteger dinheiro.",
     ),
     "en": dict(
@@ -159,6 +161,8 @@ LANGS = {
         checker_score="Signs found: {score} of 100 — band: {band}",
         bands={"high": "MANY SIGNS OF A SCAM", "medium": "ATTENTION", "low": "FEW SIGNS"},
         paper_label="The full design — evidence, weights, limits",
+        med_pdf_file="med-card-en.pdf",
+        med_pdf_label="Download the fridge-door MED card (printable PDF)",
         footer="Pausa Antes do Pix · Open source under AGPLv3 · Banks do not ask for a Pix to protect money.",
     ),
     "es": dict(
@@ -178,6 +182,8 @@ LANGS = {
         checker_score="Señales encontradas: {score} de 100 — banda: {band}",
         bands={"high": "MUCHAS SEÑALES DE ESTAFA", "medium": "ATENCIÓN", "low": "POCAS SEÑALES"},
         paper_label="El diseño completo — evidencias, pesos, límites",
+        med_pdf_file="med-card-es.pdf",
+        med_pdf_label="Descargar la tarjeta del MED para la nevera (PDF para imprimir)",
         footer="Pausa Antes do Pix · Código abierto bajo AGPLv3 · El banco no pide un Pix para proteger dinero.",
     ),
 }
@@ -289,6 +295,7 @@ TEMPLATE = """<!DOCTYPE html>
 <section class="tool med-card">
   <h2>{med_title}</h2>
   <ol>{med_steps}</ol>
+  <p><a class="big-btn" href="../assets/{med_pdf_file}" download>{med_pdf_label}</a></p>
 </section>
 <hr>
 <p><strong>{paper_label}</strong></p>
@@ -342,7 +349,7 @@ def build():
             sim_title=cfg["sim_title"], checker_title=cfg["checker_title"],
             checker_intro=cfg["checker_intro"], checker_placeholder=cfg["checker_placeholder"],
             checker_button=cfg["checker_button"],
-            med_title=med["title"],
+            med_title=med["title"], med_pdf_file=cfg["med_pdf_file"], med_pdf_label=cfg["med_pdf_label"],
             med_steps="".join(f"<li>{s}</li>" for s in med["steps"]),
             paper_label=cfg["paper_label"],
             scenarios_json=scenarios.strip(),

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pausa-antes-do-pix"
-version = "0.1.0"
+version = "0.1.1"
 description = "Pause before the Pix: branching scam simulator, a 100%-local message risk checker and a MED action card — elderly-first, plain language."
 readme = "README.md"
 license = { text = "AGPL-3.0-or-later" }
