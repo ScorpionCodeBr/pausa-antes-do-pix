@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pausa-antes-do-pix"
+version = "0.1.0"
+description = "Pause before the Pix: branching scam simulator, a 100%-local message risk checker and a MED action card — elderly-first, plain language."
+readme = "README.md"
+license = { text = "AGPL-3.0-or-later" }
+requires-python = ">=3.10"
+
+[project.scripts]
+pausa-pix = "pausa_pix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
