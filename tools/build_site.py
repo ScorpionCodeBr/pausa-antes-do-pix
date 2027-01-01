@@ -75,14 +75,17 @@ SIM_LABELS = {
     "pt": {"training": "Histórias de treino, 100% inventadas. Erre aqui para não errar de verdade.",
            "good": "Boa escolha.", "bad": "Cuidado — era o golpe.",
            "next": "Continuar", "finish": "Ver o resultado", "again": "Voltar aos treinos",
+           "listen": "Ouvir esta parte", "stop": "Parar a leitura", "options": "Suas opções:",
            "score": "Você fez as escolhas seguras em {safe} de {total} passos."},
     "en": {"training": "Training stories, 100% invented. Err here so you do not err for real.",
            "good": "Good choice.", "bad": "Careful — that was the scam.",
            "next": "Continue", "finish": "See the result", "again": "Back to the training stories",
+           "listen": "Listen to this part", "stop": "Stop the reading", "options": "Your options:",
            "score": "You made the safe choices in {safe} of {total} steps."},
     "es": {"training": "Historias de entrenamiento, 100% inventadas. Equivócate aquí para no equivocarte de verdad.",
            "good": "Buena elección.", "bad": "Cuidado — era la estafa.",
            "next": "Continuar", "finish": "Ver el resultado", "again": "Volver a los entrenamientos",
+           "listen": "Escuchar esta parte", "stop": "Detener la lectura", "options": "Tus opciones:",
            "score": "Hiciste las elecciones seguras en {safe} de {total} pasos."},
 }
 
@@ -141,6 +144,7 @@ LANGS = {
         bands={"high": "MUITOS SINAIS DE GOLPE", "medium": "ATENÇÃO", "low": "POUCOS SINAIS"},
         paper_label="O desenho completo — evidências, pesos, limites",
         med_pdf_file="med-card-pt.pdf",
+        med_listen="Ouvir o cartão do MED", med_stop="Parar a leitura",
         med_pdf_label="Baixar o cartão do MED para a geladeira (PDF para imprimir)",
         footer="Pausa Antes do Pix · Código aberto sob AGPLv3 · Banco não pede Pix para proteger dinheiro.",
     ),
@@ -162,6 +166,7 @@ LANGS = {
         bands={"high": "MANY SIGNS OF A SCAM", "medium": "ATTENTION", "low": "FEW SIGNS"},
         paper_label="The full design — evidence, weights, limits",
         med_pdf_file="med-card-en.pdf",
+        med_listen="Listen to the MED card", med_stop="Stop the reading",
         med_pdf_label="Download the fridge-door MED card (printable PDF)",
         footer="Pausa Antes do Pix · Open source under AGPLv3 · Banks do not ask for a Pix to protect money.",
     ),
@@ -183,6 +188,7 @@ LANGS = {
         bands={"high": "MUCHAS SEÑALES DE ESTAFA", "medium": "ATENCIÓN", "low": "POCAS SEÑALES"},
         paper_label="El diseño completo — evidencias, pesos, límites",
         med_pdf_file="med-card-es.pdf",
+        med_listen="Escuchar la tarjeta del MED", med_stop="Detener la lectura",
         med_pdf_label="Descargar la tarjeta del MED para la nevera (PDF para imprimir)",
         footer="Pausa Antes do Pix · Código abierto bajo AGPLv3 · El banco no pide un Pix para proteger dinero.",
     ),
@@ -295,6 +301,8 @@ TEMPLATE = """<!DOCTYPE html>
 <section class="tool med-card">
   <h2>{med_title}</h2>
   <ol>{med_steps}</ol>
+  <button id="med-listen" type="button" class="big-btn narrate-btn">{med_listen}</button>
+  <button id="med-stop" type="button" class="big-btn narrate-stop">{med_stop}</button>
   <p><a class="big-btn" href="../assets/{med_pdf_file}" download>{med_pdf_label}</a></p>
 </section>
 <hr>
@@ -308,6 +316,7 @@ TEMPLATE = """<!DOCTYPE html>
 <script>window.CHECKER_GUIDANCE = {guidance_json};</script>
 <script>window.CHECKER_BANDS = {bands_json};</script>
 <script>window.CHECKER_SCORE_FMT = {score_fmt_json};</script>
+<script src="../assets/narration.js"></script>
 <script src="../assets/checker.js"></script>
 <script src="../assets/simulator.js"></script>
 <script>
@@ -350,6 +359,7 @@ def build():
             checker_intro=cfg["checker_intro"], checker_placeholder=cfg["checker_placeholder"],
             checker_button=cfg["checker_button"],
             med_title=med["title"], med_pdf_file=cfg["med_pdf_file"], med_pdf_label=cfg["med_pdf_label"],
+            med_listen=cfg["med_listen"], med_stop=cfg["med_stop"],
             med_steps="".join(f"<li>{s}</li>" for s in med["steps"]),
             paper_label=cfg["paper_label"],
             scenarios_json=scenarios.strip(),

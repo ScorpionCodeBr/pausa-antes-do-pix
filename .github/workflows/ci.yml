@@ -32,4 +32,6 @@ jobs:
           grep -q "med-card-pt.pdf" pt/index.html
           grep -q "med-card-en.pdf" en/index.html
           grep -q "med-card-es.pdf" es/index.html
+          grep -q "assets/narration.js" pt/index.html en/index.html es/index.html
+          grep -q "med-listen" pt/index.html en/index.html es/index.html
           git diff --exit-code -- pt en es index.html

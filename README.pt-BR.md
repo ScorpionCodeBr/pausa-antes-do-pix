@@ -12,6 +12,7 @@ Foram **24 milhões de vítimas** de golpes financeiros em 12 meses no Brasil (F
 2. **Verificador de mensagens 100% local** — cole a mensagem suspeita: ele pontua os sinais de golpe documentados e explica cada um em linguagem simples. **Nada sai do seu aparelho.** Aponta sinais; nunca dá veredicto.
 3. **Cartão de ação do MED** — os primeiros passos depois de um Pix de golpe: contestar já no aplicativo do banco, prazo de até 80 dias, o que guardar de prova, onde reclamar se o banco negar.
 4. **Cartão do MED para a geladeira (PDF)** — o mesmo cartão em uma página A4 para imprimir e colar na geladeira, com campos para preencher à mão (banco, telefone do cartão, protocolo): `assets/med-card-pt.pdf`.
+5. **Narração em áudio** — botões grandes de "ouvir" leem os cenários de treino e o cartão do MED em voz alta, nos três idiomas, usando a voz que já está no seu aparelho: nada é gravado, enviado ou baixado.
 
 Desenho pensado para quem mais sofre tentativa de golpe: **letra grande, frases curtas, botões grandes** — acessibilidade como requisito, não enfeite.
 

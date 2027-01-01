@@ -89,6 +89,10 @@ main { max-width: 900px; }
 .chk-medium { background: #fef3c7; color: #78350f; border: 2px solid #b45309; }
 .chk-low { background: #dcfce7; color: #14532d; border: 2px solid #15803d; }
 .chk-guidance { font-size: 1.1em; font-weight: 600; }
+.narrate-btn { background: #fff; color: var(--ink); border-color: var(--accent); }
+.narrate-btn:hover { background: var(--paper-soft); color: var(--ink); }
+.narrate-stop { background: #fff; color: var(--alert); border-color: var(--alert); }
+.narrate-stop:hover { background: #fee2e2; color: var(--alert); }
 .med-card { border-color: var(--alert); }
 .med-card li { margin-bottom: 14px; font-size: 1.05em; }
 a.big-btn { text-decoration: none; }

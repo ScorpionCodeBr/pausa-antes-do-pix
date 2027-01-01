@@ -19,11 +19,10 @@ platform changes or scam rates, which no code here can move.
 | D1 | MED action card in PT/EN/ES, verified against BCB sources (80-day window, 7-day analysis, MED 2.0) | done |
 | E1 | Trilingual site generated from sources, elderly-first (large type, big buttons, plain language) | done |
 | E2 | CI: tests + CLI smoke + site rebuild determinism check | done |
-| F1 | Audio narration of the scenarios and the MED card (post-v1.0 candidate) | open |
+| F1 | Audio narration of the scenarios and the MED card — on-device narration (Web Speech API, the voice already on the visitor's device; nothing recorded, sent or downloaded), big listen/stop buttons in PT/EN/ES, slightly slower rate; `assets/narration.js` + simulator/MED wiring in `tools/build_site.py` | done |
 | F2 | Printable fridge-door MED card (PDF) — one A4 page per language, large type, hand fill-in fields (bank, card phone, protocol); pure-stdlib generator `tools/build_med_card.py`, facts re-verified against BCB sources on 2026-12-31 | done |
 
 ## Current count
 
-**11/12 sub-milestones = 92% of v1.0.** The one open item (F1) is a
-distribution format of content that already exists, not a new claim.
-Version stays 0.1.x until 12/12.
+**12/12 sub-milestones = 100% of v1.0.** All named sub-milestones are done;
+version is 1.0.0. Further rounds are maintenance only.

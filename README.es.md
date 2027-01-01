@@ -12,6 +12,7 @@ Brasil contó **24 millones de víctimas** de estafas financieras en 12 meses (F
 2. **Verificador de mensajes 100% local** — pega el mensaje sospechoso: puntúa las señales de estafa documentadas y explica cada una en lenguaje simple. **Nada sale de tu dispositivo.** Señala indicios; nunca da veredictos.
 3. **Tarjeta de acción del MED** — los primeros pasos tras un Pix de estafa: impugnar ya en la app del banco, plazo de hasta 80 días, qué pruebas guardar, dónde reclamar si el banco niega.
 4. **Tarjeta del MED para la nevera (PDF)** — la misma tarjeta en una página A4 para imprimir y pegar en la nevera, con campos para completar a mano (banco, teléfono de la tarjeta, protocolo): `assets/med-card-es.pdf`.
+5. **Narración en audio** — botones grandes de "escuchar" leen los escenarios de entrenamiento y la tarjeta del MED en voz alta, en los tres idiomas, usando la voz que ya está en tu dispositivo: nada se graba, se envía ni se descarga.
 
 Diseñado para quien más intentos sufre: **letra grande, frases cortas, botones grandes** — accesibilidad como requisito, no adorno.
 
